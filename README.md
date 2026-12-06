@@ -164,7 +164,7 @@ A collaborative employee management system with a JavaFX interface, client-serve
 <img src="assets/activity.svg" alt="Daily GitHub contributions over the past year; brighter cells indicate more activity" width="100%" />
 </a>
 
-<p><sub>Contribution calendar and streak stats refreshed daily from GitHub.</sub></p>
+<p><sub>The streak counts consecutive days with a GitHub contribution.</sub></p>
 
 <a href="https://github.com/emandoyesus">
 <img height="165" src="https://github-stats-extended.vercel.app/api?username=emandoyesus&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1524&amp;title_color=22d3ee&amp;icon_color=22d3ee&amp;text_color=f1f5f9&amp;rank_icon=github" alt="Emandoyesus's GitHub stats" />
@@ -194,7 +194,7 @@ A collaborative employee management system with a JavaFX interface, client-serve
 </p>
 
 <!-- Maintenance: .github/workflows/activity.yml regenerates assets/activity.svg,
-assets/streaks.svg, and assets/stars-given.svg on relevant pushes and hourly, then commits changes.
+assets/streaks.svg, and assets/stars-given.svg on pushes to main or master and every 15 minutes, then commits changes.
 Stars given counts repositories currently starred by the profile owner; it is a
 scheduled snapshot, not a live counter. Use the workflow's Run workflow button
 for an immediate refresh.

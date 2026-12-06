@@ -1,14 +1,10 @@
 name: Refresh profile activity
 on:
   schedule:
-    # Stars given is a snapshot; refresh hourly to keep it reasonably current.
-    - cron: '23 * * * *'
+    - cron: '8,23,38,53 * * * *'
   workflow_dispatch:
   push:
     branches: [main, master]
-    paths:
-      - scripts/activity.py
-      - .github/workflows/activity.yml
 permissions:
   contents: write
 concurrency:
