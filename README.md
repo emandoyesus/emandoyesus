@@ -34,7 +34,7 @@ I like the moment an idea becomes something people can actually use, and I care 
 <br />
 
 **Deep focus**<br />
-AI Engineering
+AI Engineering — I’m interested in how to build AI features into applications and test how well they work for the people using them.
 
 <br />
 
