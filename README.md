@@ -33,8 +33,8 @@ I like the moment an idea becomes something people can actually use, and I care 
 
 <br />
 
-**Deep interest**  
-Cyber security — secure design, defensive thinking, and software that holds up under scrutiny.
+**Deep focus**<br />
+AI Engineering
 
 <br />
 
