@@ -39,7 +39,7 @@ AI Engineering — My focus is integrating AI models into applications and evalu
 <br />
 
 **Focus**  
-TypeScript · React · React Native · Node.js · PostgreSQL
+TypeScript · React · Flutter · Node.js · PostgreSQL
 
 </td>
 <td width="48%" valign="middle">
