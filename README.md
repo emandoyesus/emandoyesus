@@ -34,7 +34,7 @@ I like the moment an idea becomes something people can actually use, and I care 
 <br />
 
 **Deep focus**<br />
-AI Engineering — I’m interested in how to build AI features into applications and test how well they work for the people using them.
+AI Engineering — My focus is integrating AI models into applications and evaluating their accuracy and reliability on real-world tasks.
 
 <br />
 
